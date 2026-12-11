@@ -12,6 +12,12 @@
   <img src="https://img.shields.io/badge/Location-Tunis%2C%20Tunisia-1E293B?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ramez-wechteti/ramez-wechteti/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ramez-wechteti/ramez-wechteti/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/ramez-wechteti/ramez-wechteti/output/github-snake.svg" />
+</picture>
+
 ---
 
 ### 👨‍💻 About Me
