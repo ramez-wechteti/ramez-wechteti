@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=180&section=header&text=Ramez%20Wechteti&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20%26%20DevOps%20Engineer%20%7C%20Full-Stack%20%26%20AI%20Automation&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://mark.sylphx.com/api/v1/mark/hero?type=waving&color=0:0F172A,100:2563EB&height=180&text=Ramez%20Wechteti&desc=Software%20%26%20DevOps%20Engineer%20%7C%20Full-Stack%20%26%20AI%20Automation" width="100%" />
 </div>
 
 <p align="center">
